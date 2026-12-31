@@ -1,5 +1,9 @@
 # Ecommerce Product Image Shot List Skill for Muse AI
 
+![Animated demo](demo.gif)
+
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
 An ecommerce product image shot list skill for Muse AI that plans honest ecommerce listing images and detail-page shots from verified selling points.
 
 This ecommerce product image shot list is for creators and builders who use Muse AI and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable ecommerce product image shot list workflow instead of improvising each time.
